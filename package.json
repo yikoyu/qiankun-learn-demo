@@ -1,0 +1,19 @@
+{
+  "name": "umi-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter=./packages/* run dev",
+    "build": "pnpm -r --parallel --filter=./packages/* run build",
+    "preview": "pnpm -r --parallel --filter=./packages/* run preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.23.0",
+  "devDependencies": {
+    "serve": "^14.2.5",
+    "vite-plugin-qiankun": "^1.0.15"
+  }
+}
